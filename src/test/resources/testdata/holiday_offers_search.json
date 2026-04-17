@@ -1,0 +1,75 @@
+{
+  "alternateDurations": [8, 6, 7, 9, 5, 10, 11],
+  "filters": [
+    {
+      "code": "BOARDBASIS",
+      "options": [
+        {"code": "HB", "selected": false, "count": 200, "available": true},
+        {"code": "AI", "selected": false, "count": 171, "available": true},
+        {"code": "BB", "selected": false, "count": 254, "available": true},
+        {"code": "HB+", "selected": false, "count": 11, "available": true},
+        {"code": "FB", "selected": false, "count": 32, "available": true},
+        {"code": "RO", "selected": false, "count": 148, "available": true},
+        {"code": "SC", "selected": false, "count": 16, "available": true},
+        {"code": "FB+", "selected": false, "count": 4, "available": true}
+      ]
+    },
+    {
+      "code": "HOLIDAYTYPE",
+      "options": [
+        {"code": "CITY", "selected": false, "count": 69, "available": true},
+        {"code": "BEACH", "selected": false, "count": 224, "available": true}
+      ]
+    },
+    {
+      "code": "CARRIER",
+      "options": [
+        {"code": "TOM", "selected": false, "available": true}
+      ]
+    }
+  ],
+  "numberOfNights": 7,
+  "from": [
+    {"code": "LCY", "type": "AIRPORT"},
+    {"code": "LGW", "type": "AIRPORT"},
+    {"code": "LHR", "type": "AIRPORT"},
+    {"code": "LTN", "type": "AIRPORT"},
+    {"code": "STN", "type": "AIRPORT"},
+    {"code": "SEN", "type": "AIRPORT"}
+  ],
+  "to": [
+    {"code": "HRV", "type": "COUNTRY"},
+    {"code": "ESP", "type": "COUNTRY"}
+  ],
+  "dateRange": {
+    "from": "2026-08-01",
+    "to": "2026-08-31"
+  },
+  "unitAllocations": [
+    {"paxID": 1, "paxAge": 30, "number": 1, "unitType": "ROOM"},
+    {"paxID": 2, "paxAge": 5, "number": 1, "unitType": "ROOM"},
+    {"paxID": 3, "paxAge": 1, "number": 2, "unitType": "ROOM"},
+    {"paxID": 4, "paxAge": 25, "number": 2, "unitType": "ROOM"}
+  ],
+  "travellers": [
+    {"id": 1, "age": 30},
+    {"id": 2, "age": 5},
+    {"id": 3, "age": 1},
+    {"id": 4, "age": 25}
+  ],
+  "commercialProductType": "SUN_AND_BEACH",
+  "sortBy": "TOTALPRICEASC",
+  "pageSize": 50,
+  "pageNumber": 1,
+  "metaInformation": {
+    "target": "B2C",
+    "sourceMarket": "UK",
+    "brand": "TUI_UK",
+    "provider": "TH",
+    "medium": "TUI_STORE",
+    "locale": "en_GB",
+    "currency": {
+      "currencyCode": "GBP"
+    }
+  }
+}

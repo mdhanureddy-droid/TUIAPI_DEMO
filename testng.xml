@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Test Suite" verbose="2">
+
+    <listeners>
+        <listener class-name="com.api.listeners.TestOrderListener"/>
+        <listener class-name="com.api.listeners.TestLifecycleListener"/>
+        <listener class-name="com.api.listeners.RetryTransformer"/>
+    </listeners>
+
+    <!--<test name="User API Tests">
+        <classes>
+            <class name="com.api.tests.UserTests"/>
+        </classes>
+    </test>-->
+    <test name="Holiday Offers API Tests">
+        <classes>
+            <class name="com.api.tests.HolidayOffersTests"/>
+        </classes>
+    </test>
+    <test name="Offer API Tests">
+        <classes>
+            <class name="com.api.tests.OfferApiTests"/>
+        </classes>
+    </test>
+    <test name="Cart GraphQL Tests">
+        <classes>
+            <class name="com.api.tests.GetCartTests"/>
+        </classes>
+    </test>
+    <test name="E2E Flow - HolidayOffers to OfferAPI to GetCart">
+        <classes>
+            <class name="com.api.tests.E2EFlowTests"/>
+        </classes>
+    </test>
+</suite>

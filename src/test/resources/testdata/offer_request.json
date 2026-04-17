@@ -1,0 +1,124 @@
+{
+  "metaInformation": {
+    "locale": "en-EN",
+    "market": "GB",
+    "brand": "TUI_UK",
+    "medium": "CUSTOMER_UI",
+    "businessRelationship": "B2C",
+    "agent": {
+      "agentId": "web-user"
+    },
+    "targetCurrency": {
+      "code": "GBP"
+    },
+    "productType": "FLY_AND_STAY",
+    "creditUser": null
+  },
+  "holiday": {
+    "transports": [
+      {
+        "id": "6e3c4c04-6cc7-42de-843e-7c69be858ef6",
+        "status": null,
+        "type": "OUTBOUND",
+        "segments": [
+          {
+            "id": "7268821950/7108913",
+            "journeyId": "TFSLGW5ALGWTFS",
+            "sequence": 1,
+            "marketingCarrier": "TOM",
+            "operatingCarrier": "TOM",
+            "flightNo": "TOM4534",
+            "departurePoint": "LGW",
+            "arrivalPoint": "TFS",
+            "schedule": {
+              "departureDate": "2026-12-25",
+              "departureTime": "08:25",
+              "arrivalDate": "2026-12-25",
+              "arrivalTime": "12:50"
+            },
+            "legs": null,
+            "cabinClass": "Economy",
+            "sourcingCategory": "CONTRACTED"
+          }
+        ],
+        "duration": null,
+        "travellers": [
+          {"id": "1"},
+          {"id": "2"},
+          {"id": "3"},
+          {"id": "4"}
+        ]
+      },
+      {
+        "id": "f74ed7f5-26fa-42c8-93a8-cb33094fd3f0",
+        "status": null,
+        "type": "INBOUND",
+        "segments": [
+          {
+            "id": "7268822011/7108914",
+            "journeyId": "TFSLGW5ATFSLGW",
+            "sequence": 1,
+            "marketingCarrier": "TOM",
+            "operatingCarrier": "TOM",
+            "flightNo": "TOM4535",
+            "departurePoint": "TFS",
+            "arrivalPoint": "LGW",
+            "schedule": {
+              "departureDate": "2027-01-01",
+              "departureTime": "14:10",
+              "arrivalDate": "2027-01-01",
+              "arrivalTime": "18:25"
+            },
+            "legs": null,
+            "cabinClass": "Economy",
+            "sourcingCategory": "CONTRACTED"
+          }
+        ],
+        "duration": null,
+        "travellers": [
+          {"id": "1"},
+          {"id": "2"},
+          {"id": "3"},
+          {"id": "4"}
+        ]
+      }
+    ],
+    "stays": [
+      {
+        "accommodation": {
+          "code": "974991"
+        },
+        "roomBoardRates": [
+          {
+            "boardCode": "SC",
+            "room": {
+              "type": "1BA03"
+            },
+            "travellers": [
+              {"id": "1"},
+              {"id": "2"},
+              {"id": "3"},
+              {"id": "4"}
+            ]
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "startDate": "2026-12-25",
+        "endDate": "2027-01-01",
+        "productId": "1125022968/3/723/7",
+        "productVariant": "SUN_AND_BEACH",
+        "numberOfNights": 7
+      }
+    ],
+    "travellers": [
+      {"id": "1", "type": "ADULT", "age": 30},
+      {"id": "2", "type": "ADULT", "age": 30},
+      {"id": "3", "type": "CHILD", "age": 2},
+      {"id": "4", "type": "INFANT", "age": 1}
+    ]
+  },
+  "cartId": null
+}

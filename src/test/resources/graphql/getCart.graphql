@@ -1,0 +1,630 @@
+query getCart($cartId: ID!) {
+  cart(cartId: $cartId) {
+    id
+    lastUpdatedTime
+    holiday {
+      transports {
+        ... on Flight {
+          id
+          status
+          type
+          travellers {
+            id
+          }
+          segments {
+            id
+            sequence
+            marketingCarrier
+            majorCarrier
+            flightNo
+            departurePoint
+            arrivalPoint
+            operatingCarrier
+            duration
+            schedule {
+              departureDate
+              departureTime
+              arrivalDate
+              arrivalTime
+            }
+            legs {
+              id
+              sequence
+              departurePoint
+              arrivalPoint
+              schedule {
+                departureTime
+                departureDate
+                arrivalTime
+                arrivalDate
+              }
+            }
+            equipment
+            departureTerminal
+            arrivalTerminal
+            cabinClass
+            bookingClass
+            sourcingSystem
+            sourcingCategory
+          }
+          specialServiceRequests {
+            ... on BaseOption {
+              id
+              status
+              segmentId
+              travellers {
+                id
+              }
+              code
+              category
+              price {
+                prices {
+                  type
+                  level
+                  category
+                  value {
+                    amount
+                    currency {
+                      code
+                    }
+                  }
+                  travellers {
+                    id
+                  }
+                }
+                total {
+                  amount
+                  currency {
+                    code
+                  }
+                }
+              }
+            }
+            ... on BaggageOption {
+              id
+              status
+              segmentId
+              travellers {
+                id
+              }
+              code
+              price {
+                prices {
+                  type
+                  level
+                  category
+                  value {
+                    amount
+                    currency {
+                      code
+                    }
+                  }
+                  travellers {
+                    id
+                  }
+                }
+                total {
+                  amount
+                  currency {
+                    code
+                  }
+                }
+              }
+              weight {
+                value
+                unitOfMeasure
+              }
+            }
+            ... on SeatOption {
+              id
+              status
+              segmentId
+              travellers {
+                id
+              }
+              code
+              price {
+                prices {
+                  type
+                  level
+                  category
+                  value {
+                    amount
+                    currency {
+                      code
+                    }
+                  }
+                  travellers {
+                    id
+                  }
+                }
+                total {
+                  amount
+                  currency {
+                    code
+                  }
+                }
+              }
+              column
+              row
+            }
+          }
+          cabinClass
+          duration
+          notes {
+            id
+            code
+            text
+            travellers {
+              id
+            }
+            createdAt
+            agentName
+            agentLocation
+          }
+          sourcingSystem
+          sourcingSubSystem
+          sourcingCategory
+        }
+      }
+      stays {
+        id
+        status
+        accommodation {
+          code
+        }
+        roomBoardRates {
+          id
+          status
+          room {
+            type
+          }
+          boardCode
+          travellers {
+            id
+          }
+          price {
+            prices {
+              type
+              level
+              category
+              value {
+                amount
+                currency {
+                  code
+                }
+              }
+              travellers {
+                id
+              }
+            }
+            total {
+              amount
+              currency {
+                code
+              }
+            }
+          }
+          sourcingCategory
+        }
+        extras {
+          id
+          status
+          contentId
+          code
+          travellers {
+            id
+          }
+          roomBoardRateId
+          price {
+            prices {
+              type
+              level
+              category
+              value {
+                amount
+                currency {
+                  code
+                }
+              }
+              travellers {
+                id
+              }
+            }
+            total {
+              amount
+              currency {
+                code
+              }
+            }
+          }
+          startDate
+          endDate
+        }
+        reservationPeriod {
+          checkInDate
+          checkInTime
+          checkOutDate
+          checkOutTime
+          nights
+        }
+        payAtSupplierPrice {
+          prices {
+            type
+            level
+            category
+            value {
+              amount
+              currency {
+                code
+              }
+            }
+            travellers {
+              id
+            }
+          }
+          total {
+            amount
+            currency {
+              code
+            }
+          }
+        }
+      }
+      extras {
+        category
+        items {
+          ... on AirportExtrasItem {
+            id
+            status
+            code
+            contentId
+            travellers {
+              id
+            }
+            price {
+              prices {
+                type
+                level
+                category
+                value {
+                  amount
+                  currency {
+                    code
+                  }
+                }
+                travellers {
+                  id
+                }
+              }
+              total {
+                amount
+                currency {
+                  code
+                }
+              }
+            }
+            airportExtrasStartDate: startDate
+            airportExtrasEndDate: endDate
+            carPark {
+              startTime
+              endTime
+              days
+              type
+              terminal
+              transfer {
+                duration
+                frequency
+                price {
+                  amount
+                  currency {
+                    code
+                  }
+                }
+              }
+            }
+            hotel {
+              starRating
+              checkInTime
+              checkOutTime
+              boardType
+              rooms {
+                code
+                name
+                number
+                occupancy {
+                  adults
+                  children
+                  infants
+                }
+              }
+              facilities {
+                name
+              }
+            }
+          }
+          ... on GeneralExtrasItem {
+            id
+            status
+            code
+            contentId
+            travellers {
+              id
+            }
+            price {
+              prices {
+                type
+                level
+                category
+                value {
+                  amount
+                  currency {
+                    code
+                  }
+                }
+                travellers {
+                  id
+                }
+              }
+              total {
+                amount
+                currency {
+                  code
+                }
+              }
+            }
+            startDate
+            endDate
+          }
+          ... on ExtrasItem {
+            id
+            status
+            code
+            contentId
+            travellers {
+              id
+            }
+            price {
+              prices {
+                type
+                level
+                category
+                value {
+                  amount
+                  currency {
+                    code
+                  }
+                }
+                travellers {
+                  id
+                }
+              }
+              total {
+                amount
+                currency {
+                  code
+                }
+              }
+            }
+            startDate
+            endDate
+          }
+        }
+      }
+      transfers {
+        id
+        status
+        type
+        travellers {
+          id
+        }
+        segments {
+          id
+          code
+          departurePoint
+          arrivalPoint
+          schedule {
+            departureDate
+          }
+          sourcingCategory
+          type
+        }
+        price {
+          prices {
+            type
+            level
+            category
+            value {
+              amount
+              currency {
+                code
+              }
+            }
+            travellers {
+              id
+            }
+          }
+          total {
+            amount
+            currency {
+              code
+            }
+          }
+        }
+        quantity
+      }
+      vehicles {
+        id
+        status
+        vehicleHires {
+          id
+          contentId
+          pickUpPoint {
+            code
+            type
+          }
+          dropOffPoint {
+            code
+            type
+          }
+          classRate {
+            vehicleClass {
+              code
+            }
+            rateCode {
+              code
+            }
+          }
+          reservationPeriod {
+            pickUpDate
+            pickUpTime
+            dropOffDate
+            dropOffTime
+          }
+          travellers {
+            traveller {
+              id
+            }
+            driverType
+          }
+          price {
+            prices {
+              type
+              level
+              category
+              value {
+                amount
+                currency {
+                  code
+                }
+              }
+              travellers {
+                id
+              }
+            }
+            total {
+              amount
+              currency {
+                code
+              }
+            }
+          }
+        }
+      }
+      travellers {
+        id
+        type
+        status
+        person {
+          age
+          dateOfBirth
+          firstName
+          middleName
+          lastName
+          title
+          gender
+          nationality
+          lead
+          unborn
+          deceased
+          role
+          address {
+            houseNumber
+            streetName
+            addressLine2
+            city
+            postcode
+            countryIsoCode
+          }
+          phoneNumber {
+            countryCode
+            number
+            countryISOCode
+          }
+          email
+          marketingPreferences
+        }
+      }
+      packages {
+        code
+        elements {
+          id
+          sequence
+          type
+        }
+        startDate
+        endDate
+        termsAndConditions {
+          freeCancellationDate
+          freeCancellationTime
+        }
+      }
+      price {
+        prices {
+          type
+          level
+          category
+          value {
+            amount
+            currency {
+              code
+            }
+          }
+          travellers {
+            id
+          }
+        }
+        total {
+          amount
+          currency {
+            code
+          }
+        }
+      }
+      deposits {
+        amount {
+          amount
+          currency {
+            code
+          }
+        }
+        type
+        dueDate
+      }
+    }
+    priceSummary {
+      offerPrice {
+        amount
+        currency {
+          code
+        }
+      }
+      holidayTotalPrice {
+        amount
+        currency {
+          code
+        }
+      }
+      holidayTotalPricePerPerson {
+        amount
+        currency {
+          code
+        }
+      }
+    }
+    metaInformation {
+      locale
+      market
+      brand
+      medium
+      businessRelationship
+      agent {
+        agentId
+      }
+      targetCurrency {
+        code
+      }
+      productType
+    }
+  }
+}

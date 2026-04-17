@@ -1,0 +1,32 @@
+[
+  {
+    "name": "API Status Code Mismatch",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*API status code mismatch.*"
+  },
+  {
+    "name": "Response Timeout",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*Response time exceeded.*"
+  },
+  {
+    "name": "JSON Schema Validation Failure",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*doesn't match the JSON Schema.*"
+  },
+  {
+    "name": "GraphQL Errors",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*errors.*not null.*"
+  },
+  {
+    "name": "Assertion Failures",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*expectation failed.*"
+  },
+  {
+    "name": "Skipped / No Data",
+    "matchedStatuses": ["skipped"],
+    "messageRegex": ".*"
+  }
+]
